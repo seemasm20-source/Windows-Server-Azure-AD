@@ -172,6 +172,18 @@ C:\> DISM /Online /Cleanup-Image /RestoreHealth
 C:\> sfc /scannow
 ```
 
+
+
+
+
+
+<img width="1920" height="1080" alt="Screenshot (731)" src="https://github.com/user-attachments/assets/ddce0988-6dd7-4e36-8d71-031643313340" />
+
+
+
+
+
+
 | Command | What it does |
 |---------|--------------|
 | `DISM /Online /Cleanup-Image /RestoreHealth` | Checks the Windows component store and repairs it |
