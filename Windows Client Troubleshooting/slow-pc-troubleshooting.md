@@ -5,7 +5,7 @@
 
 ---
 
-> **Lab Note:** This is a troubleshooting method written as a reference for a 1st level support technician. It describes the standard approach and does not record a real ticket. Add screenshots of your own results if you run the steps.
+
 
 ## 📋 Summary
 
@@ -49,6 +49,23 @@ A slow computer is one of the most common tickets a help desk receives. Before y
 
 > Do not end a process you don't recognise. Some belong to Windows, and ending them can make the problem worse.
 
+
+
+
+
+
+
+
+
+<img width="1920" height="1080" alt="Screenshot (726)" src="https://github.com/user-attachments/assets/57d7c32f-8f37-45c0-80c0-a5227c801b41" />
+
+
+
+
+
+
+
+
 ### Step 2 - Review Startup Apps
 
 1. In Task Manager, open **Startup apps** (called **Startup** in Windows 10).
@@ -58,6 +75,24 @@ A slow computer is one of the most common tickets a help desk receives. Before y
 
 > Never disable security software, drivers or company-managed tools. On a managed computer, follow your organisation's policy.
 
+
+
+
+
+
+<img width="1920" height="1080" alt="Screenshot (728)" src="https://github.com/user-attachments/assets/f908f7d4-8db5-4a65-bbb2-11d7078b58ac" />
+
+
+
+
+
+
+
+
+
+
+
+
 ### Step 3 - Check Windows Updates
 
 1. Open **Settings → Windows Update → Update history**.
@@ -65,6 +100,32 @@ A slow computer is one of the most common tickets a help desk receives. Before y
 3. Check whether a recent update matches the time the slowness began.
 
 > Updates can use a lot of CPU and disk while they install. A PC that is slow for an hour after an update may only need time and a restart.
+
+
+
+
+
+
+
+
+
+
+
+<img width="1920" height="1080" alt="Screenshot (729)" src="https://github.com/user-attachments/assets/a66c22f8-3552-4c66-b624-c59f7d263d36" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ### Step 4 - Check Disk Storage
 
@@ -74,6 +135,33 @@ A slow computer is one of the most common tickets a help desk receives. Before y
 4. Clean up with the Windows Storage settings (**Temporary files**), which is the safe way.
 
 > Do not delete system files or folders by hand. If the drive is almost full, ask the user before you remove their files.
+
+
+
+
+
+
+<img width="1920" height="1080" alt="Screenshot (723)" src="https://github.com/user-attachments/assets/b29ff4ca-fcb8-4589-8a3f-ca8e08835b79" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="1920" height="1080" alt="Screenshot (724)" src="https://github.com/user-attachments/assets/84332bcd-f9f4-4bb5-8b56-e2c14ccc5a5a" />
+
+
+
+
+
 
 ### Step 5 - Check the Health of Windows System Files
 
@@ -99,6 +187,19 @@ C:\> sfc /scannow
 
 > Suspected malware is a security matter. Do not continue troubleshooting alone. Report it to the security team, as in [Ticket Category List](./ticket-category-list.md).
 
+
+
+
+
+
+<img width="1920" height="1080" alt="Screenshot (730)" src="https://github.com/user-attachments/assets/9237a27d-bbc6-4568-9824-fbc23de94659" />
+
+
+
+
+
+
+
 ### Step 7 - Verify and Document
 
 1. Restart the computer, if it is needed.
@@ -109,24 +210,10 @@ C:\> sfc /scannow
 
 ---
 
-## 🛠️ Common Problems
-
-| Symptom | Likely cause | What to check |
-|---------|--------------|---------------|
-| **Slow right after start-up** | Too many startup apps | Task Manager → Startup apps |
-| **100% disk use** | A busy process, an update, a search index or an old HDD | Task Manager → Processes, then the drive type |
-| **High CPU with nothing open** | A background process, an update or malware | Sort by CPU, then run a security scan |
-| **Memory almost full** | Too many programs or browser tabs, or too little RAM | Task Manager → Memory, close what is not needed |
-| **Only the browser is slow** | An extension, many tabs, or the network | Test another browser, then the connection (see [Intermittent Connectivity](./connectivity-4.md)) |
-| **Slow after an update** | The update is still working, or failed | Update history, and a restart |
-| **Freezes or crashes** | Damaged files, a driver, or hardware | Event Viewer, then DISM and SFC |
-| **The PC is hot and noisy** | Overheating, a blocked fan | Check the vents. Escalate if it continues |
-
----
 
 ## ⬆️ When to Escalate
 
-Pass the ticket to 2nd level with your notes when:
+Pass the ticket to 2nd level with your notes when:rvfvgsx77777777yd
 
 - The cause is not found after the steps above
 - The problem comes back after you fixed it
@@ -149,7 +236,7 @@ Pass the ticket to 2nd level with your notes when:
 
 ---
 
-## 📋 Issue Summary
+## 📋 Conclusion
 
 | | Detail |
 |---|---|
